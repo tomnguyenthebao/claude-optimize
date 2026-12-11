@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.json.out
+usage*.json
+inventory*.json
