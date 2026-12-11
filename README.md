@@ -28,13 +28,13 @@ your hooks, and print no prompt text or file contents.
 ## Install
 
 ```
-git clone https://github.com/<you>/claude-optimize ~/.claude/skills/claude-optimize
+git clone https://github.com/ntbduy2512/claude-optimize ~/.claude/skills/claude-optimize
 ```
 
 On Windows (PowerShell):
 
 ```
-git clone https://github.com/<you>/claude-optimize "$env:USERPROFILE\.claude\skills\claude-optimize"
+git clone https://github.com/ntbduy2512/claude-optimize "$env:USERPROFILE\.claude\skills\claude-optimize"
 ```
 
 Needs Python 3.9 or newer on PATH. Start a new Claude Code session.
